@@ -1,1 +1,39 @@
-<!DOCTYPE html><html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=0.5, maximum-scale=3.0, user-scalable=yes"><script>(function(){function setVH(){document.documentElement.style.setProperty('--vh',(window.innerHeight*0.01)+'px')}setVH();window.addEventListener('resize',setVH);window.addEventListener('orientationchange',setVH)})();</script><title>LoopDL Products KB</title><link rel="stylesheet" href="style.css"></head><body><div class="container"><div class="sidebar"><h2>LoopDL Products KB</h2><button onclick="loadCategory('overview')">Overview</button><button onclick="loadCategory('the101')">101 Pro 2</button><button onclick="loadCategory('looptwo')">loopTwo</button><button onclick="loadCategory('mobile')">Mobile</button><button onclick="loadCategory('pricing')">Pricing</button><button onclick="loadCategory('addons')">Add-ons</button><button onclick="loadCategory('agent')">Agent Q&amp;A</button><button onclick="loadCategory('open')">Open Items</button><button onclick="loadNotes()">Notes</button></div><div class="articles"><input id="searchBox" type="text" placeholder="Search articles..." oninput="searchArticles()" onkeyup="searchArticles()"><div id="articleList">Select a category</div></div><div class="content"><h1 id="articleTitle">Welcome</h1><div id="articleContent">Select an article from the left menu.</div><div id="sourceFootnote" class="source-footnote"></div></div></div><script src="app.js"></script></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Knowledge Base</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <form id="login">
+    <h1>Knowledge Base</h1>
+    <label>Username <input name="user" autocomplete="username" required></label>
+    <label>Password <input name="pass" type="password" autocomplete="current-password" required></label>
+    <button type="submit">Log in</button>
+    <p id="msg" role="status"></p>
+  </form>
+  <div id="app" hidden>
+  <header>
+    <div>
+      <h1>SA Support Knowledge Base</h1>
+      <p>Rain Tier 1 quick reference · compiled from training transcripts dated 27 December 2026 · internal use</p>
+    </div>
+    <input id="search" type="search" placeholder="Search, e.g. refund, tower, verification" aria-label="Search articles">
+    <button id="lock" type="button">Log out</button>
+  </header>
+  <div class="layout">
+    <nav id="nav" aria-label="Categories"></nav>
+    <main>
+      <p class="notice">These notes come from transcribed coaching sessions. Confirm with your Team Leader and the Learning Hub before relying on a price, timeframe or policy. Do not add customer details to this site.</p>
+      <p id="count" role="status"></p>
+      <div id="articles"></div>
+      <noscript><p>Turn on JavaScript to view the articles.</p></noscript>
+    </main>
+  </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
